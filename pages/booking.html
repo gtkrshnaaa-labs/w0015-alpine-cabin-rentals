@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Booking | Nordkant</title>
+    <meta name="description" content="Design stock alpine cabin rental site with cabin collection, mountain guide, booking tray, and seasonal journal." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body data-page="booking" data-nav="booking">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header id="site-header" class="site-header"></header>
+
+    <main id="main-content" class="page-main" tabindex="-1">
+      <section class="page-hero">
+        <p class="eyebrow">Stay with us</p>
+        <h1>How booking and arrival work.</h1>
+        <p class="lede">Cabins are booked directly with the family who runs them. Send an inquiry from your tray and we reply within one working day.</p>
+      </section>
+      <section class="section info-section" aria-label="Booking">
+        <div class="info-block">
+          <h2>Stay rhythm</h2>
+          <p>Minimum stays are two nights in spring and autumn, three nights in winter and high summer.</p>
+          <ul class="info-list"><li>Check-in 16:00 to 20:00</li><li>Check-out by 11:00</li><li>Wood is included for the stove</li></ul>
+        </div>
+        <div class="info-block">
+          <h2>Arrival and keys</h2>
+          <p>Every booking receives a map and the code for the key safe at the cabin door. The last stretch is on foot in winter; sleds are waiting at the turning circle.</p>
+          <div class="info-cards"><article class="info-card"><h3>By car</h3><p>Parking is at the cabin or the valley turning circle.</p></article><article class="info-card"><h3>By train</h3><p>Valley station is 25 minutes by local taxi.</p></article><article class="info-card"><h3>Luggage</h3><p>Sleds and boot racks are provided for the walk in.</p></article></div>
+        </div>
+        <div class="info-block">
+          <h2>Good to know</h2>
+          <p>Cabins are off-grid or low-energy by design. Signal is weak, water comes from the valley spring, and evenings are lit mostly by lamplight and the stove.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
+    <script src="src/components/header.js" defer></script>
+    <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>
