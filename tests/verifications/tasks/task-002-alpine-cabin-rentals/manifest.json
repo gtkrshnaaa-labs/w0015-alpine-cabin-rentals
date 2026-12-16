@@ -26,16 +26,16 @@
     "title": "Nordkant Alpine Cabins complete site from PRD",
     "summary": "Design stock alpine cabin rental site with cabin collection, mountain guide, booking tray, and seasonal journal.",
     "status": "verified",
-    "revision": 1,
-    "created_at": "2026-12-16T12:38:54.312919Z",
-    "sealed_at": "2026-12-16T12:38:54.312919Z"
+    "revision": 2,
+    "created_at": "2026-12-16T21:58:32.825772Z",
+    "sealed_at": "2026-12-16T21:58:32.825772Z"
   },
   "project": {
     "name": "Nordkant Alpine Cabins",
     "path": "w0015-alpine-cabin-rentals",
     "branch": "devv",
-    "commit": "b3eac12b324adecc81877f242ba54bb293f3a29d",
-    "task_file": "tasks/003-unique-original-redesign.md"
+    "commit": "ffa363eebb166d924ee40c6b881e8d2191883d45",
+    "task_file": "tasks/003-redesign-unique-layout-and-sections.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -50,8 +50,8 @@
   "tests": {
     "command": "npx playwright test --config tests/playwright.config.js",
     "spec": "tests/e2e/site.spec.js",
-    "expected": 11,
-    "passed": 11,
+    "expected": 10,
+    "passed": 10,
     "failed": 0,
     "flaky": 0
   },
@@ -76,7 +76,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-001/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -90,13 +90,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "263b4bce07afd529d2f2190c2b8e3e5ed72c66fc51f8f953af8321c8fdba7b0f",
-      "bytes": 286593
+      "sha256": "2e3058e6275f2f30b078f4a60f03ab4b9d90e83047e1c8e0118e9097cf295154",
+      "bytes": 362198
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-001/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -110,13 +110,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "f64e61fd74131f5902aa73ad01a378577653f18bc7ce58297c9c0c76ada39882",
-      "bytes": 201843
+      "sha256": "ced51f4b610600b2cd54691669bccb584cbb445c1ee7d958fb599fc84e235844",
+      "bytes": 241306
     },
     {
       "id": "catalog-desktop",
       "file": "03-catalog-desktop.jpg",
-      "relativePath": "screenshots/run-001/03-catalog-desktop.jpg",
+      "relativePath": "screenshots/run-002/03-catalog-desktop.jpg",
       "state": "desktop",
       "page": "/pages/cabins.html",
       "feature": "catalog",
@@ -130,13 +130,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "71818f6f84289f75d10bd6823120d80311ea422f813307159718f1374ff1da67",
-      "bytes": 224434
+      "sha256": "cc0aae85126447869ff7da8f5467185e4e7588dd78aaacd7dee727d652ed3f64",
+      "bytes": 270208
     },
     {
       "id": "catalog-mobile",
       "file": "04-catalog-mobile.jpg",
-      "relativePath": "screenshots/run-001/04-catalog-mobile.jpg",
+      "relativePath": "screenshots/run-002/04-catalog-mobile.jpg",
       "state": "mobile",
       "page": "/pages/cabins.html",
       "feature": "catalog",
@@ -150,13 +150,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "2ff85ba218ecac02a4f0d0f18980c60fb62172343d6f7f80b17a5634c49d7643",
-      "bytes": 156901
+      "sha256": "72253d223ef79b6be8e10cf24ed532a2e3dd4989f89ba484955b9b4e54a97ddd",
+      "bytes": 185578
     },
     {
       "id": "catalog-search-results",
       "file": "05-catalog-search-results.jpg",
-      "relativePath": "screenshots/run-001/05-catalog-search-results.jpg",
+      "relativePath": "screenshots/run-002/05-catalog-search-results.jpg",
       "state": "search results",
       "page": "/pages/cabins.html",
       "feature": "search",
@@ -170,13 +170,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "f6e3b67a99c4357577c3c3074f5945e611ec3a4f407b57a455dd6614559934f4",
-      "bytes": 90060
+      "sha256": "1d612bc1d8aa5b7665e3dc112355820b26ea3b5aae207198abcd6706f249c991",
+      "bytes": 98342
     },
     {
       "id": "catalog-filter",
       "file": "06-catalog-filter.jpg",
-      "relativePath": "screenshots/run-001/06-catalog-filter.jpg",
+      "relativePath": "screenshots/run-002/06-catalog-filter.jpg",
       "state": "filter applied",
       "page": "/pages/cabins.html",
       "feature": "filter",
@@ -190,13 +190,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "94e037d493f4a1c1bc8277d1def76241dd8d629d91e9a22efd112b51e697e36b",
-      "bytes": 130046
+      "sha256": "761fc9d7f804433a7691478dc4c9a642edb6ef13b24e858a386f5e916f8ff229",
+      "bytes": 150446
     },
     {
       "id": "catalog-empty-state",
       "file": "07-catalog-empty-state.jpg",
-      "relativePath": "screenshots/run-001/07-catalog-empty-state.jpg",
+      "relativePath": "screenshots/run-002/07-catalog-empty-state.jpg",
       "state": "empty state",
       "page": "/pages/cabins.html",
       "feature": "search",
@@ -210,13 +210,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "b20b55b2d047710c33c2040163ba0bd9e8585d6bbcd9174d88cb0fde4bb9c3dc",
-      "bytes": 77953
+      "sha256": "e1de67a5c292b57b05f8914f50ff2827745625b91b95f8b076be1e907646e6b8",
+      "bytes": 81648
     },
     {
       "id": "catalog-quick-look-modal",
       "file": "08-catalog-quick-look-modal.jpg",
-      "relativePath": "screenshots/run-001/08-catalog-quick-look-modal.jpg",
+      "relativePath": "screenshots/run-002/08-catalog-quick-look-modal.jpg",
       "state": "modal open",
       "page": "/pages/cabins.html",
       "feature": "quick look dialog",
@@ -230,13 +230,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "c5470ec6936085c6b0a0c9185f4814d2e26c51a150db536d280f498731ee6b7a",
-      "bytes": 56559
+      "sha256": "4c08ff5c0785008403b862831ef7d475dea5e00913228065c4cc0cffc15577e2",
+      "bytes": 87801
     },
     {
       "id": "tray-empty-desktop",
       "file": "09-tray-empty-desktop.jpg",
-      "relativePath": "screenshots/run-001/09-tray-empty-desktop.jpg",
+      "relativePath": "screenshots/run-002/09-tray-empty-desktop.jpg",
       "state": "empty drawer",
       "page": "/pages/cabins.html",
       "feature": "tray drawer",
@@ -250,13 +250,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "1b1c0d603edc295159ed714d07ffe00fc5f35fa983d69eee857078f43e535a5b",
-      "bytes": 43310
+      "sha256": "48115f9933294211d32675d6954bb4020e564b4ec37bb229f2414f2a9c068693",
+      "bytes": 91243
     },
     {
       "id": "tray-filled-desktop",
       "file": "10-tray-filled-desktop.jpg",
-      "relativePath": "screenshots/run-001/10-tray-filled-desktop.jpg",
+      "relativePath": "screenshots/run-002/10-tray-filled-desktop.jpg",
       "state": "filled drawer",
       "page": "/pages/cabins.html",
       "feature": "tray drawer",
@@ -270,13 +270,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "e8f6a9ed9970b8ebffdd8cb2d83d55929272e604341642d66373d537e4a5e686",
-      "bytes": 41929
+      "sha256": "89e5f6340b80cf13c556feb8264d11a39f1bb197a6858a09dd5230bd31700324",
+      "bytes": 88018
     },
     {
       "id": "catalog-favorites",
       "file": "11-catalog-favorites.jpg",
-      "relativePath": "screenshots/run-001/11-catalog-favorites.jpg",
+      "relativePath": "screenshots/run-002/11-catalog-favorites.jpg",
       "state": "favorite saved",
       "page": "/pages/cabins.html",
       "feature": "favorites",
@@ -290,13 +290,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "0c462d859309cbb5b526947f9e8ce48b39890affdb4f31dc66532c2ad1d46154",
-      "bytes": 232215
+      "sha256": "f0e936d28b7ba0c898d4e062666c1b4efc4ebc071a301cf83433d2e202b4c91f",
+      "bytes": 257125
     },
     {
       "id": "detail-desktop",
       "file": "12-detail-desktop.jpg",
-      "relativePath": "screenshots/run-001/12-detail-desktop.jpg",
+      "relativePath": "screenshots/run-002/12-detail-desktop.jpg",
       "state": "desktop",
       "page": "/pages/cabins/ridge-a-frame.html",
       "feature": "item detail",
@@ -310,13 +310,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "efe80f5bc6b0079a11016b3d5cd207167a6bca5acaa233d912e0b4b045f95ce5",
-      "bytes": 184536
+      "sha256": "d9418d535dfe1de4d1c98540c5036571b756a897414c57f07c7f51416d537289",
+      "bytes": 198392
     },
     {
       "id": "detail-mobile",
       "file": "13-detail-mobile.jpg",
-      "relativePath": "screenshots/run-001/13-detail-mobile.jpg",
+      "relativePath": "screenshots/run-002/13-detail-mobile.jpg",
       "state": "mobile",
       "page": "/pages/cabins/ridge-a-frame.html",
       "feature": "item detail",
@@ -330,13 +330,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "7e7b6337399e2c0b33c8afacb498f04cff2a1f36f18eb1cbeafb64a05250ff1d",
-      "bytes": 141555
+      "sha256": "e5872b31a4250ffa50edb1a5a8928b9163887a9717a8b219926db6500b3ca580",
+      "bytes": 151060
     },
     {
       "id": "journal-index",
       "file": "14-journal-index.jpg",
-      "relativePath": "screenshots/run-001/14-journal-index.jpg",
+      "relativePath": "screenshots/run-002/14-journal-index.jpg",
       "state": "desktop",
       "page": "/pages/journal.html",
       "feature": "journal index",
@@ -350,13 +350,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "b4dc6066a2bdb0b645727334109f36dfbf16899333597ca62135e9ba97631627",
-      "bytes": 152874
+      "sha256": "b420a2715ffeeab7dd00a4f3e08ff2532449c5070ff89e40add870084553c414",
+      "bytes": 147381
     },
     {
       "id": "journal-post",
       "file": "15-journal-post.jpg",
-      "relativePath": "screenshots/run-001/15-journal-post.jpg",
+      "relativePath": "screenshots/run-002/15-journal-post.jpg",
       "state": "desktop",
       "page": "/pages/journal/first-snow-access.html",
       "feature": "journal article",
@@ -370,13 +370,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "8ea625675adb0c8b5c1ff47a4822432427c459f90b8f7db5ccf52ab3f53d5910",
-      "bytes": 108631
+      "sha256": "5a73e018f727fce11642e1f4c0e288049dbad8b805e2bf154b580917bb4f9689",
+      "bytes": 127990
     },
     {
       "id": "guide-desktop",
       "file": "16-guide-desktop.jpg",
-      "relativePath": "screenshots/run-001/16-guide-desktop.jpg",
+      "relativePath": "screenshots/run-002/16-guide-desktop.jpg",
       "state": "desktop",
       "page": "/pages/guide.html",
       "feature": "guide",
@@ -390,13 +390,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "ac5fb4198cca0bcd9e4149f16e7f6e79063f0bce358a35031b447a8114ff79ba",
-      "bytes": 117275
+      "sha256": "997dd5861c2ee46d48df56c3cab996d1ec6663e74358132c0aae8992bb39aa68",
+      "bytes": 122475
     },
     {
       "id": "booking-desktop",
       "file": "17-booking-desktop.jpg",
-      "relativePath": "screenshots/run-001/17-booking-desktop.jpg",
+      "relativePath": "screenshots/run-002/17-booking-desktop.jpg",
       "state": "desktop",
       "page": "/pages/booking.html",
       "feature": "booking",
@@ -410,20 +410,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "d714d7a1db350422d07eac74047d38c64b708dea1b3f5669bb3c9509ce31a636",
-      "bytes": 117433
+      "sha256": "62554c5be94f79f52bedada57efbbd91106daeb6d47691b20ea0b82ec34e85ff",
+      "bytes": 126214
     }
   ],
   "latest": {
-    "runId": "run-001",
-    "revision": 1,
+    "runId": "run-002",
+    "revision": 2,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-16T12:38:54.312919Z",
-    "markdownSha256": "9d906d4b6b9e411202bb192b2d1a5dfe877db5ec955a126a5cfaba8c3e4cc1cf",
-    "pdfSha256": "3621dc71986e5d2f4c5ad06182844904306647f51348753527ae91a291c6fc25",
-    "seal": "660951404ef3bbd7f61d45a107abe180ec984a360c7d6280af19072c36b2e9fd"
+    "runAt": "2026-12-16T21:58:32.825772Z",
+    "markdownSha256": "b00591f263b469c17fc78470a96c544d7986b37910ddd737212a96ac8ac5af47",
+    "pdfSha256": "225943860328856a3f2d1100f74c80106e0393c5a4d90a50576f0556c633beee",
+    "seal": "ddb3a0b6cfe4f92d2b60c857bafbd6d73970b4e30d1f52fba1c8659d03df4c85"
   },
   "summary": {
     "total": 17,
@@ -442,11 +442,19 @@
       "runId": "run-001",
       "date": "2026-12-16T12:38:54.312919Z",
       "summary": "Initial sealed verification package with 17 reviewed screenshots."
+    },
+    {
+      "revision": 2,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-002",
+      "date": "2026-12-16T21:58:32.825772Z",
+      "summary": "Revision 2 replaces the shared template with a bespoke original design and recaptures 17 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "660951404ef3bbd7f61d45a107abe180ec984a360c7d6280af19072c36b2e9fd",
+    "digest": "ddb3a0b6cfe4f92d2b60c857bafbd6d73970b4e30d1f52fba1c8659d03df4c85",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }
