@@ -2,11 +2,11 @@
 
 - Status: **VERIFIED**
 - Package score: **100/100**
-- Revision: 2
-- Generated: 2026-12-16T21:58:32.825772Z
+- Revision: 3
+- Generated: 2026-12-17T00:51:33.298140Z
 - Project: Nordkant Alpine Cabins
 - Target: http://127.0.0.1:4324/
-- Git commit: `ffa363eebb166d924ee40c6b881e8d2191883d45`
+- Git commit: `d8354b4ba98de7df84c008f65ba52622a92326fc`
 - Audit scope: task `task-002`
 - Browser: chromium at 1440x900 and 390x844
 - Vision review: automated capture plus AI contact-sheet inspection
@@ -66,29 +66,29 @@ Complete Alpine cabin rental collection site for Nordkant Alpine Cabins, coverin
 
 | State | Page | Feature | Required | Status | Score | Goal | Intent | Evidence |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-002/01-home-desktop.jpg) |
-| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-002/02-home-mobile.jpg) |
-| catalog-desktop | `/pages/cabins.html` | catalog | yes | passed | 100/100 | PASS | PASS | [catalog-desktop](screenshots/run-002/03-catalog-desktop.jpg) |
-| catalog-mobile | `/pages/cabins.html` | catalog | yes | passed | 100/100 | PASS | PASS | [catalog-mobile](screenshots/run-002/04-catalog-mobile.jpg) |
-| catalog-search-results | `/pages/cabins.html` | search | yes | passed | 100/100 | PASS | PASS | [catalog-search-results](screenshots/run-002/05-catalog-search-results.jpg) |
-| catalog-filter | `/pages/cabins.html` | filter | yes | passed | 100/100 | PASS | PASS | [catalog-filter](screenshots/run-002/06-catalog-filter.jpg) |
-| catalog-empty-state | `/pages/cabins.html` | search | yes | passed | 100/100 | PASS | PASS | [catalog-empty-state](screenshots/run-002/07-catalog-empty-state.jpg) |
-| catalog-quick-look-modal | `/pages/cabins.html` | quick look dialog | yes | passed | 100/100 | PASS | PASS | [catalog-quick-look-modal](screenshots/run-002/08-catalog-quick-look-modal.jpg) |
-| tray-empty-desktop | `/pages/cabins.html` | tray drawer | yes | passed | 100/100 | PASS | PASS | [tray-empty-desktop](screenshots/run-002/09-tray-empty-desktop.jpg) |
-| tray-filled-desktop | `/pages/cabins.html` | tray drawer | yes | passed | 100/100 | PASS | PASS | [tray-filled-desktop](screenshots/run-002/10-tray-filled-desktop.jpg) |
-| catalog-favorites | `/pages/cabins.html` | favorites | yes | passed | 100/100 | PASS | PASS | [catalog-favorites](screenshots/run-002/11-catalog-favorites.jpg) |
-| detail-desktop | `/pages/cabins/ridge-a-frame.html` | item detail | yes | passed | 100/100 | PASS | PASS | [detail-desktop](screenshots/run-002/12-detail-desktop.jpg) |
-| detail-mobile | `/pages/cabins/ridge-a-frame.html` | item detail | yes | passed | 100/100 | PASS | PASS | [detail-mobile](screenshots/run-002/13-detail-mobile.jpg) |
-| journal-index | `/pages/journal.html` | journal index | yes | passed | 100/100 | PASS | PASS | [journal-index](screenshots/run-002/14-journal-index.jpg) |
-| journal-post | `/pages/journal/first-snow-access.html` | journal article | yes | passed | 100/100 | PASS | PASS | [journal-post](screenshots/run-002/15-journal-post.jpg) |
-| guide-desktop | `/pages/guide.html` | guide | yes | passed | 100/100 | PASS | PASS | [guide-desktop](screenshots/run-002/16-guide-desktop.jpg) |
-| booking-desktop | `/pages/booking.html` | booking | yes | passed | 100/100 | PASS | PASS | [booking-desktop](screenshots/run-002/17-booking-desktop.jpg) |
+| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-003/01-home-desktop.jpg) |
+| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-003/02-home-mobile.jpg) |
+| catalog-desktop | `/pages/cabins.html` | catalog | yes | passed | 100/100 | PASS | PASS | [catalog-desktop](screenshots/run-003/03-catalog-desktop.jpg) |
+| catalog-mobile | `/pages/cabins.html` | catalog | yes | passed | 100/100 | PASS | PASS | [catalog-mobile](screenshots/run-003/04-catalog-mobile.jpg) |
+| catalog-search-results | `/pages/cabins.html` | search | yes | passed | 100/100 | PASS | PASS | [catalog-search-results](screenshots/run-003/05-catalog-search-results.jpg) |
+| catalog-filter | `/pages/cabins.html` | filter | yes | passed | 100/100 | PASS | PASS | [catalog-filter](screenshots/run-003/06-catalog-filter.jpg) |
+| catalog-empty-state | `/pages/cabins.html` | search | yes | passed | 100/100 | PASS | PASS | [catalog-empty-state](screenshots/run-003/07-catalog-empty-state.jpg) |
+| catalog-quick-look-modal | `/pages/cabins.html` | quick look dialog | yes | passed | 100/100 | PASS | PASS | [catalog-quick-look-modal](screenshots/run-003/08-catalog-quick-look-modal.jpg) |
+| tray-empty-desktop | `/pages/cabins.html` | tray drawer | yes | passed | 100/100 | PASS | PASS | [tray-empty-desktop](screenshots/run-003/09-tray-empty-desktop.jpg) |
+| tray-filled-desktop | `/pages/cabins.html` | tray drawer | yes | passed | 100/100 | PASS | PASS | [tray-filled-desktop](screenshots/run-003/10-tray-filled-desktop.jpg) |
+| catalog-favorites | `/pages/cabins.html` | favorites | yes | passed | 100/100 | PASS | PASS | [catalog-favorites](screenshots/run-003/11-catalog-favorites.jpg) |
+| detail-desktop | `/pages/cabins/ridge-a-frame.html` | item detail | yes | passed | 100/100 | PASS | PASS | [detail-desktop](screenshots/run-003/12-detail-desktop.jpg) |
+| detail-mobile | `/pages/cabins/ridge-a-frame.html` | item detail | yes | passed | 100/100 | PASS | PASS | [detail-mobile](screenshots/run-003/13-detail-mobile.jpg) |
+| journal-index | `/pages/journal.html` | journal index | yes | passed | 100/100 | PASS | PASS | [journal-index](screenshots/run-003/14-journal-index.jpg) |
+| journal-post | `/pages/journal/first-snow-access.html` | journal article | yes | passed | 100/100 | PASS | PASS | [journal-post](screenshots/run-003/15-journal-post.jpg) |
+| guide-desktop | `/pages/guide.html` | guide | yes | passed | 100/100 | PASS | PASS | [guide-desktop](screenshots/run-003/16-guide-desktop.jpg) |
+| booking-desktop | `/pages/booking.html` | booking | yes | passed | 100/100 | PASS | PASS | [booking-desktop](screenshots/run-003/17-booking-desktop.jpg) |
 
 ## Screenshot Evidence
 
 ### home-desktop
 
-![home-desktop](screenshots/run-002/01-home-desktop.jpg)
+![home-desktop](screenshots/run-003/01-home-desktop.jpg)
 
 - Page: `/`
 - Feature: home
@@ -100,13 +100,13 @@ Complete Alpine cabin rental collection site for Nordkant Alpine Cabins, coverin
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/01-home-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/01-home-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### home-mobile
 
-![home-mobile](screenshots/run-002/02-home-mobile.jpg)
+![home-mobile](screenshots/run-003/02-home-mobile.jpg)
 
 - Page: `/`
 - Feature: home
@@ -118,13 +118,13 @@ Complete Alpine cabin rental collection site for Nordkant Alpine Cabins, coverin
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/02-home-mobile.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/02-home-mobile.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### catalog-desktop
 
-![catalog-desktop](screenshots/run-002/03-catalog-desktop.jpg)
+![catalog-desktop](screenshots/run-003/03-catalog-desktop.jpg)
 
 - Page: `/pages/cabins.html`
 - Feature: catalog
@@ -136,13 +136,13 @@ Complete Alpine cabin rental collection site for Nordkant Alpine Cabins, coverin
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/03-catalog-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/03-catalog-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### catalog-mobile
 
-![catalog-mobile](screenshots/run-002/04-catalog-mobile.jpg)
+![catalog-mobile](screenshots/run-003/04-catalog-mobile.jpg)
 
 - Page: `/pages/cabins.html`
 - Feature: catalog
@@ -154,13 +154,13 @@ Complete Alpine cabin rental collection site for Nordkant Alpine Cabins, coverin
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/04-catalog-mobile.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/04-catalog-mobile.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### catalog-search-results
 
-![catalog-search-results](screenshots/run-002/05-catalog-search-results.jpg)
+![catalog-search-results](screenshots/run-003/05-catalog-search-results.jpg)
 
 - Page: `/pages/cabins.html`
 - Feature: search
@@ -172,13 +172,13 @@ Complete Alpine cabin rental collection site for Nordkant Alpine Cabins, coverin
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/05-catalog-search-results.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/05-catalog-search-results.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### catalog-filter
 
-![catalog-filter](screenshots/run-002/06-catalog-filter.jpg)
+![catalog-filter](screenshots/run-003/06-catalog-filter.jpg)
 
 - Page: `/pages/cabins.html`
 - Feature: filter
@@ -190,13 +190,13 @@ Complete Alpine cabin rental collection site for Nordkant Alpine Cabins, coverin
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/06-catalog-filter.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/06-catalog-filter.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### catalog-empty-state
 
-![catalog-empty-state](screenshots/run-002/07-catalog-empty-state.jpg)
+![catalog-empty-state](screenshots/run-003/07-catalog-empty-state.jpg)
 
 - Page: `/pages/cabins.html`
 - Feature: search
@@ -208,13 +208,13 @@ Complete Alpine cabin rental collection site for Nordkant Alpine Cabins, coverin
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/07-catalog-empty-state.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/07-catalog-empty-state.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### catalog-quick-look-modal
 
-![catalog-quick-look-modal](screenshots/run-002/08-catalog-quick-look-modal.jpg)
+![catalog-quick-look-modal](screenshots/run-003/08-catalog-quick-look-modal.jpg)
 
 - Page: `/pages/cabins.html`
 - Feature: quick look dialog
@@ -226,13 +226,13 @@ Complete Alpine cabin rental collection site for Nordkant Alpine Cabins, coverin
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/08-catalog-quick-look-modal.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/08-catalog-quick-look-modal.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### tray-empty-desktop
 
-![tray-empty-desktop](screenshots/run-002/09-tray-empty-desktop.jpg)
+![tray-empty-desktop](screenshots/run-003/09-tray-empty-desktop.jpg)
 
 - Page: `/pages/cabins.html`
 - Feature: tray drawer
@@ -244,13 +244,13 @@ Complete Alpine cabin rental collection site for Nordkant Alpine Cabins, coverin
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/09-tray-empty-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/09-tray-empty-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### tray-filled-desktop
 
-![tray-filled-desktop](screenshots/run-002/10-tray-filled-desktop.jpg)
+![tray-filled-desktop](screenshots/run-003/10-tray-filled-desktop.jpg)
 
 - Page: `/pages/cabins.html`
 - Feature: tray drawer
@@ -262,13 +262,13 @@ Complete Alpine cabin rental collection site for Nordkant Alpine Cabins, coverin
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/10-tray-filled-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/10-tray-filled-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### catalog-favorites
 
-![catalog-favorites](screenshots/run-002/11-catalog-favorites.jpg)
+![catalog-favorites](screenshots/run-003/11-catalog-favorites.jpg)
 
 - Page: `/pages/cabins.html`
 - Feature: favorites
@@ -280,13 +280,13 @@ Complete Alpine cabin rental collection site for Nordkant Alpine Cabins, coverin
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/11-catalog-favorites.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/11-catalog-favorites.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### detail-desktop
 
-![detail-desktop](screenshots/run-002/12-detail-desktop.jpg)
+![detail-desktop](screenshots/run-003/12-detail-desktop.jpg)
 
 - Page: `/pages/cabins/ridge-a-frame.html`
 - Feature: item detail
@@ -298,13 +298,13 @@ Complete Alpine cabin rental collection site for Nordkant Alpine Cabins, coverin
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/12-detail-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/12-detail-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### detail-mobile
 
-![detail-mobile](screenshots/run-002/13-detail-mobile.jpg)
+![detail-mobile](screenshots/run-003/13-detail-mobile.jpg)
 
 - Page: `/pages/cabins/ridge-a-frame.html`
 - Feature: item detail
@@ -316,13 +316,13 @@ Complete Alpine cabin rental collection site for Nordkant Alpine Cabins, coverin
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/13-detail-mobile.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/13-detail-mobile.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### journal-index
 
-![journal-index](screenshots/run-002/14-journal-index.jpg)
+![journal-index](screenshots/run-003/14-journal-index.jpg)
 
 - Page: `/pages/journal.html`
 - Feature: journal index
@@ -334,13 +334,13 @@ Complete Alpine cabin rental collection site for Nordkant Alpine Cabins, coverin
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/14-journal-index.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/14-journal-index.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### journal-post
 
-![journal-post](screenshots/run-002/15-journal-post.jpg)
+![journal-post](screenshots/run-003/15-journal-post.jpg)
 
 - Page: `/pages/journal/first-snow-access.html`
 - Feature: journal article
@@ -352,13 +352,13 @@ Complete Alpine cabin rental collection site for Nordkant Alpine Cabins, coverin
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/15-journal-post.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/15-journal-post.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### guide-desktop
 
-![guide-desktop](screenshots/run-002/16-guide-desktop.jpg)
+![guide-desktop](screenshots/run-003/16-guide-desktop.jpg)
 
 - Page: `/pages/guide.html`
 - Feature: guide
@@ -370,13 +370,13 @@ Complete Alpine cabin rental collection site for Nordkant Alpine Cabins, coverin
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/16-guide-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/16-guide-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### booking-desktop
 
-![booking-desktop](screenshots/run-002/17-booking-desktop.jpg)
+![booking-desktop](screenshots/run-003/17-booking-desktop.jpg)
 
 - Page: `/pages/booking.html`
 - Feature: booking
@@ -388,15 +388,17 @@ Complete Alpine cabin rental collection site for Nordkant Alpine Cabins, coverin
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/17-booking-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/17-booking-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 
 ## Findings and Fixes
 
 - Revision 1 passed the initial implementation audit at 100/100.
-- Revision 2 replaces the shared design-stock template with a bespoke visual system for this repository and recaptures every required state with zero blocking findings.
+- Revision 2 replaced the shared design-stock template with a bespoke visual system for this repository and recaptured every required state with zero blocking findings.
+- Revision 3 fixes reported layout defects and recaptures every required state with zero blocking findings.
+- Home journal preview now spans full width with the featured story followed by a balanced two-column article grid.
 
 ## Blocked and Untested Items
 
@@ -411,15 +413,17 @@ Complete Alpine cabin rental collection site for Nordkant Alpine Cabins, coverin
 
 ## Existing Evidence Audit
 
-- Revision 1 was verified at 100/100 as the implementation baseline.
-- Revision 2 audits the bespoke redesign, preserving revision 1 screenshots under `screenshots/run-001` and sealing fresh evidence under `screenshots/run-002`.
+- Revision 1 was verified at 100/100 under `screenshots/run-001` and is preserved.
+- Revision 2 was verified at 100/100 under `screenshots/run-002` and is preserved.
+- Revision 3 seals fresh evidence under `screenshots/run-003` at 100/100.
 
 ## Revision History
 
 | Revision | Status | Score | Run | Screenshots | Generated |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | verified | 100/100 | run-001 | 17 | baseline |
+| 1 | verified | 100/100 | run-001 | 17 | 2026-12-16T12:38:54.312919Z |
 | 2 | verified | 100/100 | run-002 | 17 | 2026-12-16T21:58:32.825772Z |
+| 3 | verified | 100/100 | run-003 | 17 | 2026-12-17T00:51:33.298140Z |
 
 ## Verification Seal
 

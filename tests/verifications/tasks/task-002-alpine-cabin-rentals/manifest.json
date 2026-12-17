@@ -26,16 +26,16 @@
     "title": "Nordkant Alpine Cabins complete site from PRD",
     "summary": "Design stock alpine cabin rental site with cabin collection, mountain guide, booking tray, and seasonal journal.",
     "status": "verified",
-    "revision": 2,
-    "created_at": "2026-12-16T21:58:32.825772Z",
-    "sealed_at": "2026-12-16T21:58:32.825772Z"
+    "revision": 3,
+    "created_at": "2026-12-17T00:51:33.298140Z",
+    "sealed_at": "2026-12-17T00:51:33.298140Z"
   },
   "project": {
     "name": "Nordkant Alpine Cabins",
     "path": "w0015-alpine-cabin-rentals",
     "branch": "devv",
-    "commit": "ffa363eebb166d924ee40c6b881e8d2191883d45",
-    "task_file": "tasks/003-redesign-unique-layout-and-sections.md"
+    "commit": "d8354b4ba98de7df84c008f65ba52622a92326fc",
+    "task_file": "tasks/004-fix-reported-layout-bugs.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -76,7 +76,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-003/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -90,13 +90,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "2e3058e6275f2f30b078f4a60f03ab4b9d90e83047e1c8e0118e9097cf295154",
-      "bytes": 362198
+      "sha256": "f7ebd0dd4ddb4974e9819d167a052769b55a33fc8d95b53c6556666b2f64d67f",
+      "bytes": 386484
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-003/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -110,13 +110,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "ced51f4b610600b2cd54691669bccb584cbb445c1ee7d958fb599fc84e235844",
-      "bytes": 241306
+      "sha256": "11de2aec1f8e8989c7e5f7a423558f83302c9d689166ae50f12a87d61645dd6d",
+      "bytes": 240533
     },
     {
       "id": "catalog-desktop",
       "file": "03-catalog-desktop.jpg",
-      "relativePath": "screenshots/run-002/03-catalog-desktop.jpg",
+      "relativePath": "screenshots/run-003/03-catalog-desktop.jpg",
       "state": "desktop",
       "page": "/pages/cabins.html",
       "feature": "catalog",
@@ -136,7 +136,7 @@
     {
       "id": "catalog-mobile",
       "file": "04-catalog-mobile.jpg",
-      "relativePath": "screenshots/run-002/04-catalog-mobile.jpg",
+      "relativePath": "screenshots/run-003/04-catalog-mobile.jpg",
       "state": "mobile",
       "page": "/pages/cabins.html",
       "feature": "catalog",
@@ -150,13 +150,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "72253d223ef79b6be8e10cf24ed532a2e3dd4989f89ba484955b9b4e54a97ddd",
-      "bytes": 185578
+      "sha256": "19ea231556a0b1afafb3ed934e9bb902bdbfb7051bc84da9d27fd65c93613ff6",
+      "bytes": 171720
     },
     {
       "id": "catalog-search-results",
       "file": "05-catalog-search-results.jpg",
-      "relativePath": "screenshots/run-002/05-catalog-search-results.jpg",
+      "relativePath": "screenshots/run-003/05-catalog-search-results.jpg",
       "state": "search results",
       "page": "/pages/cabins.html",
       "feature": "search",
@@ -176,7 +176,7 @@
     {
       "id": "catalog-filter",
       "file": "06-catalog-filter.jpg",
-      "relativePath": "screenshots/run-002/06-catalog-filter.jpg",
+      "relativePath": "screenshots/run-003/06-catalog-filter.jpg",
       "state": "filter applied",
       "page": "/pages/cabins.html",
       "feature": "filter",
@@ -196,7 +196,7 @@
     {
       "id": "catalog-empty-state",
       "file": "07-catalog-empty-state.jpg",
-      "relativePath": "screenshots/run-002/07-catalog-empty-state.jpg",
+      "relativePath": "screenshots/run-003/07-catalog-empty-state.jpg",
       "state": "empty state",
       "page": "/pages/cabins.html",
       "feature": "search",
@@ -216,7 +216,7 @@
     {
       "id": "catalog-quick-look-modal",
       "file": "08-catalog-quick-look-modal.jpg",
-      "relativePath": "screenshots/run-002/08-catalog-quick-look-modal.jpg",
+      "relativePath": "screenshots/run-003/08-catalog-quick-look-modal.jpg",
       "state": "modal open",
       "page": "/pages/cabins.html",
       "feature": "quick look dialog",
@@ -236,7 +236,7 @@
     {
       "id": "tray-empty-desktop",
       "file": "09-tray-empty-desktop.jpg",
-      "relativePath": "screenshots/run-002/09-tray-empty-desktop.jpg",
+      "relativePath": "screenshots/run-003/09-tray-empty-desktop.jpg",
       "state": "empty drawer",
       "page": "/pages/cabins.html",
       "feature": "tray drawer",
@@ -256,7 +256,7 @@
     {
       "id": "tray-filled-desktop",
       "file": "10-tray-filled-desktop.jpg",
-      "relativePath": "screenshots/run-002/10-tray-filled-desktop.jpg",
+      "relativePath": "screenshots/run-003/10-tray-filled-desktop.jpg",
       "state": "filled drawer",
       "page": "/pages/cabins.html",
       "feature": "tray drawer",
@@ -270,13 +270,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "89e5f6340b80cf13c556feb8264d11a39f1bb197a6858a09dd5230bd31700324",
-      "bytes": 88018
+      "sha256": "4658b5f655f6daa86937e7e7a3253248f301d5955b9a40a48605f1987f570ae1",
+      "bytes": 88697
     },
     {
       "id": "catalog-favorites",
       "file": "11-catalog-favorites.jpg",
-      "relativePath": "screenshots/run-002/11-catalog-favorites.jpg",
+      "relativePath": "screenshots/run-003/11-catalog-favorites.jpg",
       "state": "favorite saved",
       "page": "/pages/cabins.html",
       "feature": "favorites",
@@ -290,13 +290,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "f0e936d28b7ba0c898d4e062666c1b4efc4ebc071a301cf83433d2e202b4c91f",
-      "bytes": 257125
+      "sha256": "bacad3d9e078e130a8da25eddb9584e8c081bdb8f1f73ca93f4200ea9d68da9b",
+      "bytes": 285318
     },
     {
       "id": "detail-desktop",
       "file": "12-detail-desktop.jpg",
-      "relativePath": "screenshots/run-002/12-detail-desktop.jpg",
+      "relativePath": "screenshots/run-003/12-detail-desktop.jpg",
       "state": "desktop",
       "page": "/pages/cabins/ridge-a-frame.html",
       "feature": "item detail",
@@ -316,7 +316,7 @@
     {
       "id": "detail-mobile",
       "file": "13-detail-mobile.jpg",
-      "relativePath": "screenshots/run-002/13-detail-mobile.jpg",
+      "relativePath": "screenshots/run-003/13-detail-mobile.jpg",
       "state": "mobile",
       "page": "/pages/cabins/ridge-a-frame.html",
       "feature": "item detail",
@@ -330,13 +330,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "e5872b31a4250ffa50edb1a5a8928b9163887a9717a8b219926db6500b3ca580",
-      "bytes": 151060
+      "sha256": "9bcbd4506962a9e3e9b3dfb9368269188c431750d8074796fbedd147177f8868",
+      "bytes": 141878
     },
     {
       "id": "journal-index",
       "file": "14-journal-index.jpg",
-      "relativePath": "screenshots/run-002/14-journal-index.jpg",
+      "relativePath": "screenshots/run-003/14-journal-index.jpg",
       "state": "desktop",
       "page": "/pages/journal.html",
       "feature": "journal index",
@@ -356,7 +356,7 @@
     {
       "id": "journal-post",
       "file": "15-journal-post.jpg",
-      "relativePath": "screenshots/run-002/15-journal-post.jpg",
+      "relativePath": "screenshots/run-003/15-journal-post.jpg",
       "state": "desktop",
       "page": "/pages/journal/first-snow-access.html",
       "feature": "journal article",
@@ -376,7 +376,7 @@
     {
       "id": "guide-desktop",
       "file": "16-guide-desktop.jpg",
-      "relativePath": "screenshots/run-002/16-guide-desktop.jpg",
+      "relativePath": "screenshots/run-003/16-guide-desktop.jpg",
       "state": "desktop",
       "page": "/pages/guide.html",
       "feature": "guide",
@@ -396,7 +396,7 @@
     {
       "id": "booking-desktop",
       "file": "17-booking-desktop.jpg",
-      "relativePath": "screenshots/run-002/17-booking-desktop.jpg",
+      "relativePath": "screenshots/run-003/17-booking-desktop.jpg",
       "state": "desktop",
       "page": "/pages/booking.html",
       "feature": "booking",
@@ -415,15 +415,15 @@
     }
   ],
   "latest": {
-    "runId": "run-002",
-    "revision": 2,
+    "runId": "run-003",
+    "revision": 3,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-16T21:58:32.825772Z",
-    "markdownSha256": "b00591f263b469c17fc78470a96c544d7986b37910ddd737212a96ac8ac5af47",
-    "pdfSha256": "225943860328856a3f2d1100f74c80106e0393c5a4d90a50576f0556c633beee",
-    "seal": "ddb3a0b6cfe4f92d2b60c857bafbd6d73970b4e30d1f52fba1c8659d03df4c85"
+    "runAt": "2026-12-17T00:51:33.298140Z",
+    "markdownSha256": "1421e241896a317dd628c414991cbc0b3b271e54a7736a4d3024525bd94fc312",
+    "pdfSha256": "5b352feae8a54216bd3c184f32b9b1b55d1595e351b7091c1d32ebfbd99a872b",
+    "seal": "819c0dbb97ed580e2cd183be3758892d7cb636d6843f17e09e52d9473aa63a04"
   },
   "summary": {
     "total": 17,
@@ -450,11 +450,19 @@
       "runId": "run-002",
       "date": "2026-12-16T21:58:32.825772Z",
       "summary": "Revision 2 replaces the shared template with a bespoke original design and recaptures 17 reviewed screenshots."
+    },
+    {
+      "revision": 3,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-003",
+      "date": "2026-12-17T00:51:33.298140Z",
+      "summary": "Revision 3 fixes reported layout defects and recaptures 17 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "ddb3a0b6cfe4f92d2b60c857bafbd6d73970b4e30d1f52fba1c8659d03df4c85",
+    "digest": "819c0dbb97ed580e2cd183be3758892d7cb636d6843f17e09e52d9473aa63a04",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }

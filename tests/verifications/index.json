@@ -1,15 +1,15 @@
 {
   "schema": "verification-index/v1",
   "project": "Nordkant Alpine Cabins",
-  "updated_at": "2026-12-16T21:58:34.018165Z",
+  "updated_at": "2026-12-17T00:51:36.304131Z",
   "packages": [
     {
       "id": "task-002-alpine-cabin-rentals",
       "path": "tasks/task-002-alpine-cabin-rentals",
       "status": "verified",
-      "revision": 2,
+      "revision": 3,
       "score": 100,
-      "seal": "ddb3a0b6cfe4f92d2b60c857bafbd6d73970b4e30d1f52fba1c8659d03df4c85"
+      "seal": "819c0dbb97ed580e2cd183be3758892d7cb636d6843f17e09e52d9473aa63a04"
     }
   ]
 }
